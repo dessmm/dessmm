@@ -1,8 +1,6 @@
-# Hi, I'm Dwayne 👋
+<img src="./header.svg" width="100%" alt="Hi, I'm Dwayne. Full-stack developer and Computer Science student.">
 
-Full-stack developer and 4th-year Computer Science student at Negros Oriental State University, Philippines.
-
-I build booking systems, dashboards, and web platforms for clients.
+4th-year Computer Science student at Negros Oriental State University, Philippines. I build booking systems, dashboards, and web platforms for clients.
 
 ## Stack
 
